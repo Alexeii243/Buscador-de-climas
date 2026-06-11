@@ -6,7 +6,7 @@ import Spinner from "./Components/Spinner/Spinner.tsx";
 import Alert from "./Components/Alert/Alert.tsx";
 
 function App() {
-
+console.log(import.meta.env.VITE_API_KEY)
     const {weather, fetchWeather, isEmpty, loading,notfound} = useWeather()
 
   return (
